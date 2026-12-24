@@ -1,20 +1,23 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CLUB CHEF | كلوب شيف — Kénitra</title>
-<style>:root{--primary:#1a1a2e;--accent:#e94560;--cream:#f6f6f8;--ink:#1c2430;--muted:#6b7280}
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CLUB CHEF | كلوب شيف — القنيطرة، المغرب</title>
+<style>
+:root{--primary:#1c1c22;--accent:#e4572e;--cream:#faf5f0;--ink:#1c2430;--muted:#6b7280}
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,Arial,sans-serif}
 body{background:var(--cream);color:var(--ink)}
-.demo-note{background:#fff3cd;color:#7a5b00;text-align:center;padding:10px;font-size:14px;font-weight:700}
-header{position:sticky;top:0;z-index:10;background:var(--primary);color:#fff;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+header{position:sticky;top:0;z-index:10;background:var(--primary);color:#fff;padding:14px 5%;display:flex;justify-content:space-between;align-items:center}
 .logo{font-size:24px;font-weight:800;letter-spacing:.5px}.logo span{color:var(--accent)}
 nav a{color:#eee;text-decoration:none;margin:0 12px;font-size:15px}
 .lang{background:var(--accent);color:var(--primary);border:0;padding:8px 18px;border-radius:20px;font-weight:700;cursor:pointer}
-.hero{color:#fff;text-align:center;padding:90px 6% 80px}
-.hero .kicker{color:var(--accent);letter-spacing:3px;font-size:14px;margin-bottom:14px;font-weight:700}
+.hero{background:linear-gradient(135deg,#1c1c22e6,#1c1c22b8),url('https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat var(--primary);color:#fff;text-align:center;padding:90px 6% 80px}
+.hero .kicker{color:var(--accent);letter-spacing:3px;font-size:14px;margin-bottom:14px}
 .hero h1{font-size:52px;line-height:1.25;margin-bottom:16px}
 .hero p{color:#e6e6e6;font-size:19px;max-width:680px;margin:0 auto 30px;line-height:1.9}
 .btn{display:inline-block;background:#25d366;color:#fff;padding:15px 36px;border-radius:30px;text-decoration:none;font-weight:800;font-size:17px;box-shadow:0 10px 30px rgba(37,211,102,.35)}
+.btn.alt{background:var(--accent);color:var(--primary);box-shadow:none;margin-inline-start:10px}
 .stats{display:flex;justify-content:center;gap:50px;margin-top:55px;flex-wrap:wrap}
 .stats b{font-size:30px;color:var(--accent);display:block}.stats span{color:#d8d8d8;font-size:14px}
 section{padding:70px 6%;max-width:1200px;margin:auto}
@@ -32,78 +35,82 @@ h2{text-align:center;font-size:36px;margin-bottom:10px}h2 span{color:var(--accen
 .why{background:var(--primary);color:#fff;max-width:none}
 .why .grid{max-width:1100px;margin:auto}
 .feat{text-align:center;padding:26px}.feat .ic{font-size:42px;margin-bottom:12px}
-.feat h3{margin-bottom:8px}.feat p{color:#ddd;line-height:1.8}
-.visit{text-align:center}.visit .box{background:#fff;border-radius:18px;box-shadow:0 8px 30px rgba(0,0,0,.08);padding:36px;max-width:640px;margin:auto}
-.visit p{font-size:18px;line-height:2;color:var(--muted);margin-bottom:24px}
-footer{background:#111;color:#bbb;text-align:center;padding:26px;font-size:14px}
+.feat h3{color:var(--accent);margin-bottom:8px}.feat p{color:#ddd;line-height:1.9}
+.visit{text-align:center}
+.visit .box{background:#fff;border-radius:20px;padding:40px;box-shadow:0 8px 30px rgba(0,0,0,.08);line-height:2.1;font-size:18px}
+footer{background:var(--primary);color:#ccc;text-align:center;padding:30px;line-height:2}
 .wa{position:fixed;bottom:22px;inset-inline-end:22px;background:#25d366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.3);z-index:20}
-@media(max-width:640px){.hero h1{font-size:36px}nav{display:none}}
-.hero{background:linear-gradient(135deg,#1a1a2ee6,#1a1a2eb8),url('https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat var(--primary)}</style></head>
+.demo-note{background:#fff3cd;color:#7a5b00;text-align:center;padding:10px;font-size:14px}
+@media(max-width:700px){.hero h1{font-size:36px}nav{display:none}}
+</style>
+</head>
 <body>
-<div class="demo-note" data-ar="نسخة تجريبية للعرض فقط — الأثمنة والصور للتوضيح" data-fr="Démo — prix et photos à titre d'illustration">نسخة تجريبية للعرض فقط — الأثمنة والصور للتوضيح</div>
-<header><div class="logo">CLUB <span>CHEF</span></div>
-<nav><a href="#products" data-ar="المنتجات والخدمات" data-fr="Produits & services">المنتجات والخدمات</a><a href="#why" data-ar="علاش حنا؟" data-fr="Pourquoi nous">علاش حنا؟</a><a href="#visit" data-ar="تواصل" data-fr="Contact">تواصل</a></nav>
-<button class="lang" onclick="toggleLang()">Français</button></header>
-<div class="hero"><div class="kicker" data-ar="تجهيزات المطاعم — القنيطرة" data-fr="Équipement de restauration — Kénitra">تجهيزات المطاعم — القنيطرة</div>
-<h1 data-ar="كلوب شيف" data-fr="CLUB CHEF">كلوب شيف</h1>
-<p data-ar="تجهيزات احترافية للمطاعم والمقاهي والمخابز بجودة عالية" data-fr="Équipements professionnels pour restaurants, cafés et boulangeries">تجهيزات احترافية للمطاعم والمقاهي والمخابز بجودة عالية</p>
-<a class="btn" href="https://wa.me/212600000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%AF%D9%8A%D8%A7%D9%84%D9%83%D9%85" target="_blank" rel="noopener" data-ar="💬 اطلب عبر واتساب" data-fr="💬 Commander sur WhatsApp">💬 اطلب عبر واتساب</a>
-<div class="stats"><div><b>+6</b><span data-ar="منتجات وخدمات" data-fr="produits & services">منتجات وخدمات</span></div>
-<div><b>100%</b><span data-ar="جودة مضمونة" data-fr="qualité garantie">جودة مضمونة</span></div>
-<div><b data-ar="القنيطرة" data-fr="Kénitra">القنيطرة</b><span data-ar="المدينة" data-fr="ville">المدينة</span></div></div></div>
-<section id="products"><h2 data-ar="منتجاتنا وخدماتنا" data-fr="Nos produits & services">منتجاتنا وخدماتنا</h2>
-<p class="sub" data-ar="اختار اللي عجبك واطلب مباشرة عبر واتساب" data-fr="Choisissez et commandez directement par WhatsApp">اختار اللي عجبك واطلب مباشرة عبر واتساب</p>
-<div class="grid"><article class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1584267385494-9fdd9a71ad75?q=80&w=900&auto=format&fit=crop" alt="Fours professionnels" loading="lazy"></div><div class="body">
-<h3 data-ar="أفران احترافية" data-fr="Fours professionnels">أفران احترافية</h3>
-<p data-ar="جودة مضمونة، والطلب ساهل عبر واتساب." data-fr="Qualité garantie, commande facile par WhatsApp.">جودة مضمونة، والطلب ساهل عبر واتساب.</p>
-<span class="price">18,000 <span data-ar="درهم" data-fr="MAD">درهم</span></span>
-<a class="order" href="https://wa.me/212600000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%A3%D9%81%D8%B1%D8%A7%D9%86%20%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81%D9%8A%D8%A9%20%2818000%20%D8%AF%D8%B1%D9%87%D9%85%29" target="_blank" rel="noopener" data-ar="اطلب واتساب" data-fr="Commander">اطلب واتساب</a>
-</div></article>
-<article class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?q=80&w=900&auto=format&fit=crop" alt="Vitrines réfrigérées" loading="lazy"></div><div class="body">
-<h3 data-ar="ثلاجات عرض" data-fr="Vitrines réfrigérées">ثلاجات عرض</h3>
-<p data-ar="جودة مضمونة، والطلب ساهل عبر واتساب." data-fr="Qualité garantie, commande facile par WhatsApp.">جودة مضمونة، والطلب ساهل عبر واتساب.</p>
-<span class="price">12,000 <span data-ar="درهم" data-fr="MAD">درهم</span></span>
-<a class="order" href="https://wa.me/212600000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%AB%D9%84%D8%A7%D8%AC%D8%A7%D8%AA%20%D8%B9%D8%B1%D8%B6%20%2812000%20%D8%AF%D8%B1%D9%87%D9%85%29" target="_blank" rel="noopener" data-ar="اطلب واتساب" data-fr="Commander">اطلب واتساب</a>
-</div></article>
-<article class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?q=80&w=900&auto=format&fit=crop" alt="Machines à espresso" loading="lazy"></div><div class="body">
-<h3 data-ar="آلات قهوة إسبريسو" data-fr="Machines à espresso">آلات قهوة إسبريسو</h3>
-<p data-ar="جودة مضمونة، والطلب ساهل عبر واتساب." data-fr="Qualité garantie, commande facile par WhatsApp.">جودة مضمونة، والطلب ساهل عبر واتساب.</p>
-<span class="price">9,500 <span data-ar="درهم" data-fr="MAD">درهم</span></span>
-<a class="order" href="https://wa.me/212600000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%A2%D9%84%D8%A7%D8%AA%20%D9%82%D9%87%D9%88%D8%A9%20%D8%A5%D8%B3%D8%A8%D8%B1%D9%8A%D8%B3%D9%88%20%289500%20%D8%AF%D8%B1%D9%87%D9%85%29" target="_blank" rel="noopener" data-ar="اطلب واتساب" data-fr="Commander">اطلب واتساب</a>
-</div></article>
-<article class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1570222094114-d054a817e56b?q=80&w=900&auto=format&fit=crop" alt="Mixeurs industriels" loading="lazy"></div><div class="body">
-<h3 data-ar="خلاطات صناعية" data-fr="Mixeurs industriels">خلاطات صناعية</h3>
-<p data-ar="جودة مضمونة، والطلب ساهل عبر واتساب." data-fr="Qualité garantie, commande facile par WhatsApp.">جودة مضمونة، والطلب ساهل عبر واتساب.</p>
-<span class="price">3,200 <span data-ar="درهم" data-fr="MAD">درهم</span></span>
-<a class="order" href="https://wa.me/212600000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%AE%D9%84%D8%A7%D8%B7%D8%A7%D8%AA%20%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9%20%283200%20%D8%AF%D8%B1%D9%87%D9%85%29" target="_blank" rel="noopener" data-ar="اطلب واتساب" data-fr="Commander">اطلب واتساب</a>
-</div></article>
-<article class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?q=80&w=900&auto=format&fit=crop" alt="Ustensiles de cuisine" loading="lazy"></div><div class="body">
-<h3 data-ar="أواني الطبخ" data-fr="Ustensiles de cuisine">أواني الطبخ</h3>
-<p data-ar="جودة مضمونة، والطلب ساهل عبر واتساب." data-fr="Qualité garantie, commande facile par WhatsApp.">جودة مضمونة، والطلب ساهل عبر واتساب.</p>
-<span class="price">450 <span data-ar="درهم" data-fr="MAD">درهم</span></span>
-<a class="order" href="https://wa.me/212600000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%A3%D9%88%D8%A7%D9%86%D9%8A%20%D8%A7%D9%84%D8%B7%D8%A8%D8%AE%20%28450%20%D8%AF%D8%B1%D9%87%D9%85%29" target="_blank" rel="noopener" data-ar="اطلب واتساب" data-fr="Commander">اطلب واتساب</a>
-</div></article>
-<article class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?q=80&w=900&auto=format&fit=crop" alt="Tables en inox" loading="lazy"></div><div class="body">
-<h3 data-ar="طاولات إينوكس" data-fr="Tables en inox">طاولات إينوكس</h3>
-<p data-ar="جودة مضمونة، والطلب ساهل عبر واتساب." data-fr="Qualité garantie, commande facile par WhatsApp.">جودة مضمونة، والطلب ساهل عبر واتساب.</p>
-<span class="price">2,800 <span data-ar="درهم" data-fr="MAD">درهم</span></span>
-<a class="order" href="https://wa.me/212600000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%B7%D8%A7%D9%88%D9%84%D8%A7%D8%AA%20%D8%A5%D9%8A%D9%86%D9%88%D9%83%D8%B3%20%282800%20%D8%AF%D8%B1%D9%87%D9%85%29" target="_blank" rel="noopener" data-ar="اطلب واتساب" data-fr="Commander">اطلب واتساب</a>
-</div></article>
-</div></section>
-<section class="why" id="why"><h2 data-ar="علاش تختارنا؟" data-fr="Pourquoi nous choisir ?">علاش تختارنا؟</h2><div class="grid">
-<div class="feat"><div class="ic">⭐</div><h3 data-ar="جودة عالية" data-fr="Haute qualité">جودة عالية</h3><p data-ar="منتجات وخدمات مختارة بعناية وتليق بكم." data-fr="Produits et services sélectionnés avec soin.">منتجات وخدمات مختارة بعناية وتليق بكم.</p></div>
-<div class="feat"><div class="ic">🚚</div><h3 data-ar="خدمة سريعة" data-fr="Service rapide">خدمة سريعة</h3><p data-ar="استجابة سريعة وتوصيل داخل المدينة." data-fr="Réponse rapide et livraison en ville.">استجابة سريعة وتوصيل داخل المدينة.</p></div>
-<div class="feat"><div class="ic">💬</div><h3 data-ar="طلب ساهل" data-fr="Commande facile">طلب ساهل</h3><p data-ar="اطلب عبر واتساب وجاوبك في أقرب وقت." data-fr="Commandez par WhatsApp, réponse rapide.">اطلب عبر واتساب وجاوبك في أقرب وقت.</p></div>
-</div></section>
-<section class="visit" id="visit"><h2 data-ar="زورونا أو تواصلوا معنا" data-fr="Visitez-nous ou contactez-nous">زورونا أو تواصلوا معنا</h2>
-<div class="box"><p><span data-ar="المدينة" data-fr="Ville">المدينة</span>: <span data-ar="القنيطرة" data-fr="Kénitra">القنيطرة</span><br>
-<span data-ar="أوقات العمل: الاثنين – السبت، 9:00 – 19:00" data-fr="Horaires : lundi – samedi, 9h00 – 19h00">أوقات العمل: الاثنين – السبت، 9:00 – 19:00</span><br>
-WhatsApp: 06 00 00 00 00</p>
-<a class="btn" href="https://wa.me/212600000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85" target="_blank" rel="noopener" data-ar="💬 راسلنا في واتساب" data-fr="💬 Écrivez-nous sur WhatsApp">💬 راسلنا في واتساب</a></div></section>
-<footer>© CLUB CHEF — <span data-ar="نموذج تجريبي من إعداد إسماعيل" data-fr="Démo préparée par Ismail">نموذج تجريبي من إعداد إسماعيل</span></footer>
-<a class="wa" href="https://wa.me/212600000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
-<script>let lang='ar';
-function toggleLang(){lang=lang==='ar'?'fr':'ar';
-document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
-document.querySelectorAll('[data-ar]').forEach(e=>e.textContent=e.dataset[lang]);
-document.querySelector('.lang').textContent=lang==='ar'?'Français':'العربية';}</script></body></html>
+<div class="demo-note" data-ar="نسخة تجريبية للعرض فقط — أعدّها إسماعيل" data-en="Demo preview only — prepared by Ismail">نسخة تجريبية للعرض فقط — أعدّها إسماعيل</div>
+<header>
+<div class="logo">CLUB <span>CHEF</span></div>
+<nav>
+<a href="#items" data-ar="منتجاتنا" data-en="Products">منتجاتنا</a>
+<a href="#why" data-ar="لماذا نحن" data-en="Why Us">لماذا نحن</a>
+<a href="#visit" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a>
+</nav>
+<button class="lang" onclick="toggleLang()" id="langBtn">English</button>
+</header>
+<div class="hero">
+<div class="kicker" data-ar="القنيطرة • تجهيزات المطاعم" data-en="KENITRA • RESTAURANT EQUIPMENT">القنيطرة • تجهيزات المطاعم</div>
+<h1 data-ar="كل ما يحتاجه مطبخك المهني" data-en="All Your Pro Kitchen Needs">كل ما يحتاجه مطبخك المهني</h1>
+<p data-ar="تجهيزات مطاعم ومقاهي في القنيطرة بجودة مضمونة. اطلب عبر واتساب." data-en="Restaurant/café equipment in Kenitra, guaranteed quality. Order on WhatsApp.">تجهيزات مطاعم ومقاهي في القنيطرة بجودة مضمونة. اطلب عبر واتساب.</p>
+<a class="btn" href="https://wa.me/212600000000" data-ar="اطلب عبر واتساب" data-en="Order on WhatsApp">اطلب عبر واتساب</a>
+<a class="btn alt" href="#items" data-ar="منتجاتنا" data-en="Our Products">منتجاتنا</a>
+<div class="stats"><div><b>150+</b><span data-ar="مطعم مجهز" data-en="Restaurants Equipped">مطعم مجهز</span></div><div><b>4.8★</b><span data-ar="تقييم الزبناء" data-en="Client Rating">تقييم الزبناء</span></div><div><b>Kénitra</b><span data-ar="القنيطرة" data-en="Kenitra">القنيطرة</span></div></div>
+</div>
+<section id="items">
+<h2 data-ar="منتجات <span>كلوب شيف</span>" data-en="Our <span>Products</span>">منتجات <span>كلوب شيف</span></h2>
+<p class="sub" data-ar="اختر واضغط «اطلب الآن»" data-en="Choose and tap “Order Now”">اختر واضغط «اطلب الآن»</p>
+<div class="grid" id="products"></div>
+</section>
+<section class="why" id="why">
+<h2 data-ar="لماذا <span>كلوب شيف؟</span>" data-en="Why <span>CLUB CHEF?</span>">لماذا <span>كلوب شيف؟</span></h2>
+<p class="sub" style="color:#ddd" data-ar="تجربة سهلة من هاتفك" data-en="An easy experience from your phone">تجربة سهلة من هاتفك</p>
+<div class="grid"><div class="feat"><div class="ic">👨‍🍳</div><h3 data-ar="خبرة الميدان" data-en="Field Experience">خبرة الميدان</h3><p data-ar="نعرف حاجيات المطاعم." data-en="We know restaurant needs.">نعرف حاجيات المطاعم.</p></div><div class="feat"><div class="ic">🛡️</div><h3 data-ar="ضمان وخدمة" data-en="Warranty & Service">ضمان وخدمة</h3><p data-ar="ضمان وصيانة." data-en="Warranty and maintenance.">ضمان وصيانة.</p></div><div class="feat"><div class="ic">💬</div><h3 data-ar="عرض سريع" data-en="Fast Quote">عرض سريع</h3><p data-ar="عرض ثمن واتساب." data-en="Quote on WhatsApp.">عرض ثمن واتساب.</p></div></div>
+</section>
+<section class="visit" id="visit">
+<h2 data-ar="تواصل <span>معنا</span>" data-en="Contact <span>Us</span>">تواصل <span>معنا</span></h2>
+<p class="sub" data-ar="نرد عليك على واتساب في أوقات العمل" data-en="We reply on WhatsApp during working hours">نرد عليك على واتساب في أوقات العمل</p>
+<div class="box">
+<p>📍 <span data-ar="القنيطرة، المغرب" data-en="Kenitra, Morocco">القنيطرة، المغرب</span></p>
+<p>📱 <span dir="ltr">+212 6 00 00 00 00</span></p>
+<br><a class="btn" href="https://wa.me/212600000000" data-ar="تحدث معنا الآن" data-en="Chat With Us Now">تحدث معنا الآن</a>
+</div>
+</section>
+<footer>
+<div class="logo" style="font-size:22px">CLUB <span>CHEF</span></div>
+<p data-ar="القنيطرة، المغرب" data-en="Kenitra, Morocco">القنيطرة، المغرب</p>
+</footer>
+<a class="wa" href="https://wa.me/212600000000" aria-label="WhatsApp">💬</a>
+<script>
+const WA='212600000000';
+const CUR={ar:'درهم',en:'MAD'};
+const ORDER={ar:'اطلب الآن',en:'Order Now'};
+const VERB={ar:'أرغب بطلب',en:'I would like to order'};
+const products=[{"img": "https://images.unsplash.com/photo-1584267385494-9fdd9a71ad75?q=80&w=800&auto=format&fit=crop", "ar": "فرن مهني", "en": "Pro Oven", "ard": "أفران غاز وكهرباء.", "end": "Gas and electric ovens.", "price": "8,500"}, {"img": "https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?q=80&w=800&auto=format&fit=crop", "ar": "ثلاجة عرض", "en": "Display Fridge", "ard": "للمقاهي والمحلات.", "end": "For cafés and shops.", "price": "6,900"}, {"img": "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?q=80&w=800&auto=format&fit=crop", "ar": "معدات قهوة", "en": "Coffee Equipment", "ard": "إسبريسو ومطاحن مهنية.", "end": "Espresso and pro grinders.", "price": "12,000"}, {"img": "https://images.unsplash.com/photo-1570222094114-d054a817e56b?q=80&w=800&auto=format&fit=crop", "ar": "طاولات إينوكس", "en": "Stainless Tables", "ard": "طاولات عمل متينة.", "end": "Durable work tables.", "price": "1,800"}, {"img": "https://images.unsplash.com/photo-1556911220-bff31c812dba?q=80&w=800&auto=format&fit=crop", "ar": "أواني مهنية", "en": "Pro Cookware", "ard": "قدور ومقالي مهنية.", "end": "Pro pots and pans.", "price": "450"}, {"img": "https://images.unsplash.com/photo-1556911220-bff31c812dba?q=80&w=800&auto=format&fit=crop", "ar": "تجهيز مطعم كامل", "en": "Full Setup", "ard": "مطعمك من الصفر.", "end": "Your restaurant from scratch.", "price": "50,000"}];
+let lang='ar';
+function render(){
+ document.getElementById('products').innerHTML=products.map(p=>`
+ <div class="card"><div class="thumb"><img src="${p.img}" alt="${lang==='ar'?p.ar:p.en}" loading="lazy"></div><div class="body">
+ <h3>${lang==='ar'?p.ar:p.en}</h3><p>${lang==='ar'?p.ard:p.end}</p>
+ <span class="price">${lang==='ar'?'ابتداءً من '+p.price+' '+CUR.ar:'From '+CUR.en+' '+p.price}</span>
+ <a class="order" href="https://wa.me/${WA}?text=${encodeURIComponent((lang==='ar'?'مرحباً، '+VERB.ar+': ':'Hello, '+VERB.en+': ')+(lang==='ar'?p.ar:p.en))}">${ORDER[lang]}</a>
+ </div></div>`).join('');
+}
+function toggleLang(){
+ lang=lang==='ar'?'en':'ar';
+ document.documentElement.lang=lang;
+ document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+ document.querySelectorAll('[data-ar]').forEach(el=>el.innerHTML=el.dataset[lang]);
+ document.getElementById('langBtn').textContent=lang==='ar'?'English':'العربية';
+ render();
+}
+render();
+</script>
+</body>
+</html>
