@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ML Delice chez SAYTHARA | إم إل ديليس — تمارة، المغرب</title>
+<style>
+:root{--primary:#33151f;--accent:#e0a458;--cream:#faf6ee;--ink:#1c2430;--muted:#6b7280}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,Arial,sans-serif}
+body{background:var(--cream);color:var(--ink)}
+header{position:sticky;top:0;z-index:10;background:var(--primary);color:#fff;padding:14px 5%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:24px;font-weight:800;letter-spacing:.5px}.logo span{color:var(--accent)}
+nav a{color:#eee;text-decoration:none;margin:0 12px;font-size:15px}
+.lang{background:var(--accent);color:var(--primary);border:0;padding:8px 18px;border-radius:20px;font-weight:700;cursor:pointer}
+.hero{background:linear-gradient(135deg,#33151fe6,#33151fb8),url('https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat var(--primary);color:#fff;text-align:center;padding:90px 6% 80px}
+.hero .kicker{color:var(--accent);letter-spacing:3px;font-size:14px;margin-bottom:14px}
+.hero h1{font-size:52px;line-height:1.25;margin-bottom:16px}
+.hero p{color:#e6e6e6;font-size:19px;max-width:680px;margin:0 auto 30px;line-height:1.9}
+.btn{display:inline-block;background:#25d366;color:#fff;padding:15px 36px;border-radius:30px;text-decoration:none;font-weight:800;font-size:17px;box-shadow:0 10px 30px rgba(37,211,102,.35)}
+.btn.alt{background:var(--accent);color:var(--primary);box-shadow:none;margin-inline-start:10px}
+.stats{display:flex;justify-content:center;gap:50px;margin-top:55px;flex-wrap:wrap}
+.stats b{font-size:30px;color:var(--accent);display:block}.stats span{color:#d8d8d8;font-size:14px}
+section{padding:70px 6%;max-width:1200px;margin:auto}
+h2{text-align:center;font-size:36px;margin-bottom:10px}h2 span{color:var(--accent)}
+.sub{text-align:center;color:var(--muted);margin-bottom:42px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,.08)}
+.thumb{height:240px;background:#e8e0d0;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .body{padding:20px}.card h3{font-size:20px;margin-bottom:6px}
+.card p{color:var(--muted);font-size:15px;line-height:1.8;margin-bottom:14px}
+.price{color:var(--accent);font-weight:800;font-size:18px}
+.order{float:inline-end;background:var(--primary);color:#fff;padding:8px 18px;border-radius:20px;text-decoration:none;font-size:14px;font-weight:700}
+.why{background:var(--primary);color:#fff;max-width:none}
+.why .grid{max-width:1100px;margin:auto}
+.feat{text-align:center;padding:26px}.feat .ic{font-size:42px;margin-bottom:12px}
+.feat h3{color:var(--accent);margin-bottom:8px}.feat p{color:#ddd;line-height:1.9}
+.visit{text-align:center}
+.visit .box{background:#fff;border-radius:20px;padding:40px;box-shadow:0 8px 30px rgba(0,0,0,.08);line-height:2.1;font-size:18px}
+footer{background:var(--primary);color:#ccc;text-align:center;padding:30px;line-height:2}
+.wa{position:fixed;bottom:22px;inset-inline-end:22px;background:#25d366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.3);z-index:20}
+.demo-note{background:#fff3cd;color:#7a5b00;text-align:center;padding:10px;font-size:14px}
+@media(max-width:700px){.hero h1{font-size:36px}nav{display:none}}
+</style>
+</head>
+<body>
+<div class="demo-note" data-ar="نسخة تجريبية للعرض فقط — أعدّها إسماعيل" data-en="Demo preview only — prepared by Ismail">نسخة تجريبية للعرض فقط — أعدّها إسماعيل</div>
+<header>
+<div class="logo">ML Delice <span>chez SAYTHARA</span></div>
+<nav>
+<a href="#items" data-ar="خدماتنا" data-en="Services">خدماتنا</a>
+<a href="#why" data-ar="لماذا نحن" data-en="Why Us">لماذا نحن</a>
+<a href="#visit" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a>
+</nav>
+<button class="lang" onclick="toggleLang()" id="langBtn">English</button>
+</header>
+<div class="hero">
+<div class="kicker" data-ar="تمارة • مطعم" data-en="TÉMARA • RESTAURANT">تمارة • مطعم</div>
+<h1 data-ar="أطباق آسيوية… بنكهة أصلية" data-en="Asian Dishes, Authentic Taste">أطباق آسيوية… بنكهة أصلية</h1>
+<p data-ar="مطبخ آسيوي ومغربي في تمارة. اطلب عبر واتساب." data-en="Asian and Moroccan kitchen in Témara. Order on WhatsApp.">مطبخ آسيوي ومغربي في تمارة. اطلب عبر واتساب.</p>
+<a class="btn" href="https://wa.me/212600000000" data-ar="اطلب الآن عبر واتساب" data-en="Order Now on WhatsApp">اطلب الآن عبر واتساب</a>
+<a class="btn alt" href="#items" data-ar="خدماتنا" data-en="Our Services">خدماتنا</a>
+<div class="stats"><div><b>35+</b><span data-ar="طبق" data-en="Dishes">طبق</span></div><div><b>4.8★</b><span data-ar="تقييم الزبناء" data-en="Rating">تقييم الزبناء</span></div><div><b>Témara</b><span data-ar="تمارة" data-en="Témara">تمارة</span></div></div>
+</div>
+<section id="items">
+<h2 data-ar="منتجات <span>إم إل ديليس</span>" data-en="Our <span>Services</span>">منتجات <span>إم إل ديليس</span></h2>
+<p class="sub" data-ar="اختر واضغط «اطلب الآن»" data-en="Choose and tap “Order Now”">اختر واضغط «اطلب الآن»</p>
+<div class="grid" id="products"></div>
+</section>
+<section class="why" id="why">
+<h2 data-ar="لماذا <span>إم إل ديليس؟</span>" data-en="Why <span>ML Delice chez SAYTHARA?</span>">لماذا <span>إم إل ديليس؟</span></h2>
+<p class="sub" style="color:#ddd" data-ar="تجربة سهلة من هاتفك" data-en="An easy experience from your phone">تجربة سهلة من هاتفك</p>
+<div class="grid"><div class="feat"><div class="ic">🍜</div><h3 data-ar="نكهات آسيوية" data-en="Asian Flavours">نكهات آسيوية</h3><p data-ar="وصفات أصلية." data-en="Authentic recipes.">وصفات أصلية.</p></div><div class="feat"><div class="ic">⭐</div><h3 data-ar="مكونات طازجة" data-en="Fresh Ingredients">مكونات طازجة</h3><p data-ar="تحضير عند الطلب." data-en="Cooked to order.">تحضير عند الطلب.</p></div><div class="feat"><div class="ic">💬</div><h3 data-ar="طلب سريع" data-en="Fast Order">طلب سريع</h3><p data-ar="اطلب عبر واتساب." data-en="Order on WhatsApp.">اطلب عبر واتساب.</p></div></div>
+</section>
+<section class="visit" id="visit">
+<h2 data-ar="تواصل <span>معنا</span>" data-en="Contact <span>Us</span>">تواصل <span>معنا</span></h2>
+<p class="sub" data-ar="نرد عليك على واتساب في أوقات العمل" data-en="We reply on WhatsApp during working hours">نرد عليك على واتساب في أوقات العمل</p>
+<div class="box">
+<p>📍 <span data-ar="تمارة، المغرب" data-en="Témara, Morocco">تمارة، المغرب</span></p>
+<p>📱 <span dir="ltr">+212 6 00 00 00 00</span></p>
+<br><a class="btn" href="https://wa.me/212600000000" data-ar="تحدث معنا الآن" data-en="Chat With Us Now">تحدث معنا الآن</a>
+</div>
+</section>
+<footer>
+<div class="logo" style="font-size:22px">ML Delice <span>chez SAYTHARA</span></div>
+<p data-ar="تمارة، المغرب" data-en="Témara, Morocco">تمارة، المغرب</p>
+</footer>
+<a class="wa" href="https://wa.me/212600000000" aria-label="WhatsApp">💬</a>
+<script>
+const WA='212600000000';
+const CUR={ar:'درهم',en:'MAD'};
+const ORDER={ar:'اطلب الآن',en:'Order Now'};
+const VERB={ar:'أرغب بطلب',en:'I would like to order'};
+const products=[{"img": "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?q=80&w=800&auto=format&fit=crop", "ar": "نودلز بالخضار", "en": "Vegetable Noodles", "ard": "صلصة آسيوية خاصة.", "end": "Special Asian sauce.", "price": "55"}, {"img": "https://images.unsplash.com/photo-1512058564366-18510be2db19?q=80&w=800&auto=format&fit=crop", "ar": "أرز مقلي", "en": "Fried Rice", "ard": "بالدجاج والخضار.", "end": "Chicken and vegetables.", "price": "60"}, {"img": "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?q=80&w=800&auto=format&fit=crop", "ar": "حساء آسيوي", "en": "Asian Soup", "ard": "حار ومنعش.", "end": "Spicy and fresh.", "price": "40"}, {"img": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=800&auto=format&fit=crop", "ar": "سلطة آسيوية", "en": "Asian Salad", "ard": "خفيفة ومقرمشة.", "end": "Light and crunchy.", "price": "45"}, {"img": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=800&auto=format&fit=crop", "ar": "طبق اللحم", "en": "Beef Plate", "ard": "لحم متبل مشوي.", "end": "Marinated grilled beef.", "price": "85"}, {"img": "https://images.unsplash.com/photo-1551024506-0bccd828d307?q=80&w=800&auto=format&fit=crop", "ar": "تحلية", "en": "Dessert", "ard": "حلوى اليوم.", "end": "Dessert of the day.", "price": "30"}];
+let lang='ar';
+function render(){
+ document.getElementById('products').innerHTML=products.map(p=>`
+ <div class="card"><div class="thumb"><img src="${p.img}" alt="${lang==='ar'?p.ar:p.en}" loading="lazy"></div><div class="body">
+ <h3>${lang==='ar'?p.ar:p.en}</h3><p>${lang==='ar'?p.ard:p.end}</p>
+ <span class="price">${lang==='ar'?'ابتداءً من '+p.price+' '+CUR.ar:'From '+CUR.en+' '+p.price}</span>
+ <a class="order" href="https://wa.me/${WA}?text=${encodeURIComponent((lang==='ar'?'مرحباً، '+VERB.ar+': ':'Hello, '+VERB.en+': ')+(lang==='ar'?p.ar:p.en))}">${ORDER[lang]}</a>
+ </div></div>`).join('');
+}
+function toggleLang(){
+ lang=lang==='ar'?'en':'ar';
+ document.documentElement.lang=lang;
+ document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+ document.querySelectorAll('[data-ar]').forEach(el=>el.innerHTML=el.dataset[lang]);
+ document.getElementById('langBtn').textContent=lang==='ar'?'English':'العربية';
+ render();
+}
+render();
+</script>
+</body>
+</html>
