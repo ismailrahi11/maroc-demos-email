@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiki&#x27;s Café | مقهى ومخبزة — الدار البيضاء بوركوني، المغرب</title>
+<style>:root{--primary:#1a2e35;--accent:#c9a24b;--cream:#faf6ee;--ink:#1c2430;--muted:#6b7280}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,Arial,sans-serif}
+body{background:var(--cream);color:var(--ink)}
+header{position:sticky;top:0;z-index:10;background:var(--primary);color:#fff;padding:14px 5%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:24px;font-weight:800}.logo span{color:var(--accent)}
+nav a{color:#eee;text-decoration:none;margin:0 12px;font-size:15px}
+.lang{background:var(--accent);color:var(--primary);border:0;padding:8px 18px;border-radius:20px;font-weight:700;cursor:pointer}
+.hero{background:linear-gradient(135deg,#1a2e35e6,#1a2e35b8),url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat var(--primary);color:#fff;text-align:center;padding:90px 6% 80px}
+.hero .kicker{color:var(--accent);letter-spacing:3px;font-size:14px;margin-bottom:14px}
+.hero h1{font-size:52px;line-height:1.25;margin-bottom:16px}
+.hero p{color:#e6e6e6;font-size:19px;max-width:680px;margin:0 auto 30px;line-height:1.9}
+.btn{display:inline-block;background:#25d366;color:#fff;padding:15px 36px;border-radius:30px;text-decoration:none;font-weight:800;font-size:17px}
+.btn.alt{background:var(--accent);color:var(--primary);margin-inline-start:10px}
+.stats{display:flex;justify-content:center;gap:50px;margin-top:55px;flex-wrap:wrap}
+.stats b{font-size:30px;color:var(--accent);display:block}.stats span{color:#d8d8d8;font-size:14px}
+section{padding:70px 6%;max-width:1200px;margin:auto}
+h2{text-align:center;font-size:36px;margin-bottom:10px}h2 span{color:var(--accent)}
+.sub{text-align:center;color:var(--muted);margin-bottom:42px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,.08)}
+.thumb{height:240px;overflow:hidden}.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.card .body{padding:20px}.card h3{font-size:20px;margin-bottom:6px}
+.card p{color:var(--muted);font-size:15px;line-height:1.8;margin-bottom:14px}
+.price{color:var(--accent);font-weight:800;font-size:18px}
+.order{float:inline-end;background:var(--primary);color:#fff;padding:8px 18px;border-radius:20px;text-decoration:none;font-size:14px;font-weight:700}
+.why{background:var(--primary);color:#fff;max-width:none}.why .grid{max-width:1100px;margin:auto}
+.feat{text-align:center;padding:26px}.feat .ic{font-size:42px;margin-bottom:12px}
+.feat h3{color:var(--accent);margin-bottom:8px}.feat p{color:#ddd;line-height:1.9}
+.visit{text-align:center}.visit .box{background:#fff;border-radius:20px;padding:40px;box-shadow:0 8px 30px rgba(0,0,0,.08);line-height:2.1;font-size:18px}
+footer{background:var(--primary);color:#ccc;text-align:center;padding:30px;line-height:2}
+.wa{position:fixed;bottom:22px;inset-inline-end:22px;background:#25d366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;text-decoration:none;z-index:20}
+.demo-note{background:#fff3cd;color:#7a5b00;text-align:center;padding:10px;font-size:14px}
+@media(max-width:700px){.hero h1{font-size:36px}nav{display:none}}</style></head><body>
+<div class="demo-note" data-ar="نسخة تجريبية للعرض فقط — أعدّها إسماعيل" data-en="Demo preview only — prepared by Ismail">نسخة تجريبية للعرض فقط — أعدّها إسماعيل</div>
+<header><div class="logo">Kiki&#x27;s <span>Café</span></div>
+<nav><a href="#items" data-ar="خدماتنا" data-en="Services">خدماتنا</a><a href="#why" data-ar="لماذا نحن" data-en="Why Us">لماذا نحن</a><a href="#visit" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></nav>
+<button class="lang" onclick="toggleLang()" id="langBtn">English</button></header>
+<div class="hero">
+<div class="kicker" data-ar="الدار البيضاء بوركوني • مقهى ومخبزة" data-en="CASABLANCA BOURGOGNE • CAFE & BAKERY">الدار البيضاء بوركوني • مقهى ومخبزة</div>
+<h1 data-ar="Kiki&#x27;s Café" data-en="Kiki&#x27;s Café">Kiki&#x27;s Café</h1>
+<p data-ar="مقهى ومخبزة راقٍ في الدار البيضاء بوركوني. اكتشف خدماتنا واحجز أو اطلب عبر واتساب." data-en="Refined Cafe & Bakery in Casablanca Bourgogne. Discover our services and book or order on WhatsApp.">مقهى ومخبزة راقٍ في الدار البيضاء بوركوني. اكتشف خدماتنا واحجز أو اطلب عبر واتساب.</p>
+<a class="btn" href="https://wa.me/212661361014" data-ar="تواصل عبر واتساب" data-en="Chat on WhatsApp">تواصل عبر واتساب</a>
+<a class="btn alt" href="#items" data-ar="خدماتنا" data-en="Our Services">خدماتنا</a>
+<div class="stats"><div><b>1000+</b><span data-ar="زبون سعيد" data-en="Happy Clients">زبون سعيد</span></div><div><b>4.9★</b><span data-ar="تقييم الزبناء" data-en="Client Rating">تقييم الزبناء</span></div><div><b>Casablanca Bourgogne</b><span data-ar="الدار البيضاء بوركوني" data-en="Casablanca Bourgogne">الدار البيضاء بوركوني</span></div></div>
+</div>
+<section id="items"><h2 data-ar="خدمات <span>Kiki&#x27;s Café</span>" data-en="Our <span>Services</span>">خدمات <span>Kiki&#x27;s Café</span></h2>
+<p class="sub" data-ar="اختر واضغط «اطلب الآن» — الأسعار نموذجية قابلة للتعديل" data-en="Pick and tap Order Now — sample prices, adjustable">اختر واضغط «اطلب الآن» — الأسعار نموذجية قابلة للتعديل</p>
+<div class="grid"><div class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=800&auto=format&fit=crop" alt="Dish of the Day"></div>
+<div class="body"><h3 data-ar="طبق اليوم" data-en="Dish of the Day">طبق اليوم</h3>
+<p data-ar="جودة عالية وخدمة راقية في الدار البيضاء بوركوني." data-en="Premium quality and refined service in Casablanca Bourgogne.">جودة عالية وخدمة راقية في الدار البيضاء بوركوني.</p>
+<span class="price">80 <span data-ar="درهم" data-en="MAD">درهم</span></span>
+<a class="order" href="https://wa.me/212661361014?text=Dish of the Day" data-ar="اطلب الآن" data-en="Order Now">اطلب الآن</a></div></div>
+<div class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=800&auto=format&fit=crop" alt="Moroccan Tagine"></div>
+<div class="body"><h3 data-ar="طاجين مغربي" data-en="Moroccan Tagine">طاجين مغربي</h3>
+<p data-ar="جودة عالية وخدمة راقية في الدار البيضاء بوركوني." data-en="Premium quality and refined service in Casablanca Bourgogne.">جودة عالية وخدمة راقية في الدار البيضاء بوركوني.</p>
+<span class="price">90 <span data-ar="درهم" data-en="MAD">درهم</span></span>
+<a class="order" href="https://wa.me/212661361014?text=Moroccan Tagine" data-ar="اطلب الآن" data-en="Order Now">اطلب الآن</a></div></div>
+<div class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=800&auto=format&fit=crop" alt="Grill Platter"></div>
+<div class="body"><h3 data-ar="مشويات" data-en="Grill Platter">مشويات</h3>
+<p data-ar="جودة عالية وخدمة راقية في الدار البيضاء بوركوني." data-en="Premium quality and refined service in Casablanca Bourgogne.">جودة عالية وخدمة راقية في الدار البيضاء بوركوني.</p>
+<span class="price">120 <span data-ar="درهم" data-en="MAD">درهم</span></span>
+<a class="order" href="https://wa.me/212661361014?text=Grill Platter" data-ar="اطلب الآن" data-en="Order Now">اطلب الآن</a></div></div>
+<div class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=800&auto=format&fit=crop" alt="Pizza"></div>
+<div class="body"><h3 data-ar="بيتزا" data-en="Pizza">بيتزا</h3>
+<p data-ar="جودة عالية وخدمة راقية في الدار البيضاء بوركوني." data-en="Premium quality and refined service in Casablanca Bourgogne.">جودة عالية وخدمة راقية في الدار البيضاء بوركوني.</p>
+<span class="price">70 <span data-ar="درهم" data-en="MAD">درهم</span></span>
+<a class="order" href="https://wa.me/212661361014?text=Pizza" data-ar="اطلب الآن" data-en="Order Now">اطلب الآن</a></div></div>
+<div class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=800&auto=format&fit=crop" alt="Fresh Salad"></div>
+<div class="body"><h3 data-ar="سلطة طازجة" data-en="Fresh Salad">سلطة طازجة</h3>
+<p data-ar="جودة عالية وخدمة راقية في الدار البيضاء بوركوني." data-en="Premium quality and refined service in Casablanca Bourgogne.">جودة عالية وخدمة راقية في الدار البيضاء بوركوني.</p>
+<span class="price">45 <span data-ar="درهم" data-en="MAD">درهم</span></span>
+<a class="order" href="https://wa.me/212661361014?text=Fresh Salad" data-ar="اطلب الآن" data-en="Order Now">اطلب الآن</a></div></div>
+<div class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=800&auto=format&fit=crop" alt="Fresh Juice"></div>
+<div class="body"><h3 data-ar="عصير طبيعي" data-en="Fresh Juice">عصير طبيعي</h3>
+<p data-ar="جودة عالية وخدمة راقية في الدار البيضاء بوركوني." data-en="Premium quality and refined service in Casablanca Bourgogne.">جودة عالية وخدمة راقية في الدار البيضاء بوركوني.</p>
+<span class="price">30 <span data-ar="درهم" data-en="MAD">درهم</span></span>
+<a class="order" href="https://wa.me/212661361014?text=Fresh Juice" data-ar="اطلب الآن" data-en="Order Now">اطلب الآن</a></div></div>
+</div></section>
+<section class="why" id="why"><h2 data-ar="لماذا <span>نحن؟</span>" data-en="Why <span>Us?</span>">لماذا <span>نحن؟</span></h2>
+<div class="grid">
+<div class="feat"><div class="ic">⭐</div><h3 data-ar="جودة مضمونة" data-en="Guaranteed Quality">جودة مضمونة</h3><p data-ar="اهتمام بأدق التفاصيل في كل خدمة." data-en="Attention to every detail, every time.">اهتمام بأدق التفاصيل في كل خدمة.</p></div>
+<div class="feat"><div class="ic">💬</div><h3 data-ar="حجز سريع" data-en="Fast Booking">حجز سريع</h3><p data-ar="تواصل مباشر عبر واتساب في أي وقت." data-en="Direct WhatsApp contact anytime.">تواصل مباشر عبر واتساب في أي وقت.</p></div>
+<div class="feat"><div class="ic">📍</div><h3 data-ar="موقع مميز" data-en="Prime Location">موقع مميز</h3><p data-ar="في قلب الدار البيضاء بوركوني، قريب منكم." data-en="In the heart of Casablanca Bourgogne, close to you.">في قلب الدار البيضاء بوركوني، قريب منكم.</p></div>
+</div></section>
+<section class="visit" id="visit"><h2 data-ar="زورونا في <span>الدار البيضاء بوركوني</span>" data-en="Visit Us in <span>Casablanca Bourgogne</span>">زورونا في <span>الدار البيضاء بوركوني</span></h2>
+<div class="box"><p data-ar="Kiki&#x27;s Café — الدار البيضاء بوركوني، المغرب" data-en="Kiki&#x27;s Café — Casablanca Bourgogne, Morocco">Kiki&#x27;s Café — الدار البيضاء بوركوني، المغرب</p>
+<p data-ar="للطلب أو الحجز: واتساب" data-en="To order or book: WhatsApp">للطلب أو الحجز: واتساب</p>
+<a class="btn" href="https://wa.me/212661361014" data-ar="تواصل عبر واتساب" data-en="Chat on WhatsApp">تواصل عبر واتساب</a></div></section>
+<footer><p>Kiki&#x27;s Café © 2026 — الدار البيضاء بوركوني</p>
+<p data-ar="نسخة تجريبية أعدّها إسماعيل رحي — 0638023110" data-en="Demo prepared by Ismail Rahi — 0638023110">نسخة تجريبية أعدّها إسماعيل رحي — 0638023110</p></footer>
+<a class="wa" href="https://wa.me/212661361014">💬</a>
+<script>
+let ar=true;
+function toggleLang(){ar=!ar;document.documentElement.lang=ar?'ar':'en';document.documentElement.dir=ar?'rtl':'ltr';
+document.querySelectorAll('[data-ar]').forEach(e=>e.innerHTML=ar?e.dataset.ar:e.dataset.en);
+document.getElementById('langBtn').textContent=ar?'English':'العربية';}
+</script></body></html>
